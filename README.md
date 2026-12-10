@@ -48,3 +48,7 @@ Generate clients, mocks, or docs with any OpenAPI 3.1 tool (e.g. `openapi-genera
 ## Source
 
 Schemas derived from <https://docs.ag-ui.com/concepts/events>.
+
+## See also
+
+- [moadim](https://moadim.io/) — loop engineering: build, schedule & run agent loops.
